@@ -52,7 +52,7 @@ I'm a Computer Engineering graduate from **Don Bosco Institute of Technology (DB
       </p>
       <p>Full-stack educational assessment platform for early screening and dynamic intervention of children (ages 6–10) with insufficient number sense / dyscalculia. Features a <strong>38-level adaptive test</strong> across Addition, Subtraction &amp; Multiplication, Text-to-Speech, video hints, and automated PDF reports with Area, Bar &amp; Pie charts.</p>
       <p align="center">
-        <a href="https://github.com/om-ghate/ED-SENSE"><strong>View Repository →</strong></a>
+        <a href="https://github.com/om-ghate/EDSENSE"><strong>View Repository →</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
