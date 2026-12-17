@@ -1,120 +1,163 @@
+<!-- ==================== HEADER BANNER ==================== -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Om+Ghate+%F0%9F%91%8B;A+Data+Enthusiast+%F0%9F%93%8A;Learning+Data+Analytics+%2B+DS+%2B+AI;Turning+raw+data+into+real+insights" alt="Typing SVG" />
 
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1000&color=1E3A8A&center=true&vCenter=true&width=650&lines=Turning+raw+data+into+actionable+insights+%F0%9F%93%8A;Data+Science+%26+Analytics+with+GenAI+%F0%9F%A4%96;Full-Stack+Web+%26+Dashboard+Developer+%F0%9F%92%BB;I+find+SQL+queries+strangely+satisfying+%E2%9A%A1" alt="Typing SVG" />
+
+<br />
 
 <p align="center">
   <a href="https://github.com/om-ghate">
-    <img src="https://komarev.com/ghpvc/?username=om-ghate&label=Profile%20Views&color=2F80ED&style=flat" alt="Profile views" />
+    <img src="https://komarev.com/ghpvc/?username=om-ghate&label=Profile%20Views&color=1E3A8A&style=for-the-badge" alt="Profile views" />
   </a>
   <a href="mailto:omghate9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-omghate9%40gmail.com-2F80ED?style=flat&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-omghate9@gmail.com-1E3A8A?style=for-the-badge&logo=gmail&logoColor=FBBF24" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/om-ghate/">
-    <img src="https://img.shields.io/badge/LinkedIn-om--ghate-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-om--ghate-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/om_ghate/">
-    <img src="https://img.shields.io/badge/LeetCode-om__ghate-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode" />
+    <img src="https://img.shields.io/badge/LeetCode-om__ghate-F59E0B?style=for-the-badge&logo=leetcode&logoColor=0F172A" alt="LeetCode" />
+  </a>
+  <a href="https://drive.google.com/file/d/1WupAxt1jnicsRYiy6q9GD9hbb-pQ8V0Q/view?usp=sharing">
+    <img src="https://img.shields.io/badge/Resume-View%20PDF-172554?style=for-the-badge&logo=googledrive&logoColor=FBBF24" alt="Resume" />
   </a>
 </p>
+
+</div>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🌱 Currently learning **Data Analytics, Data Science & AI**
-- 🤝 Looking to collaborate on **real-world data projects**
-- 💬 Ask me about **data, insights & technology**
-- ⚡ Fun fact: **I find SQL queries strangely satisfying**
-- 📄 Know more about my experience → **[Resume / Portfolio](https://drive.google.com/file/d/1WupAxt1jnicsRYiy6q9GD9hbb-pQ8V0Q/view?usp=sharing)**
-- 📫 Reach me at **[omghate9@gmail.com](mailto:omghate9@gmail.com)**
+I'm a Computer Engineering graduate from **Don Bosco Institute of Technology (DBIT), Mumbai** and currently pursuing my **Postgraduate Program in Data Science & Analytics with GenAI**. I love bridging the gap between raw data and clean, usable products—whether that's an exploratory Jupyter notebook, a SQL-driven analytical database, an interactive Excel dashboard, or a full-stack web app.
 
----
-### 🛠️ Languages & Tools
-
-#### 💻 Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python" title="Python" />
-  <img src="https://skillicons.dev/icons?i=cpp" title="C++" />
-  <img src="https://skillicons.dev/icons?i=java" title="Java" />
-  <img src="https://skillicons.dev/icons?i=js" title="JavaScript" />
-</p>
-
-#### 📊 Data Analytics & Business Intelligence
-
-<p align="left">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="45" width="45" alt="Pandas" title="Pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="45" width="45" alt="NumPy" title="Numpy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="45" width="45" alt="Matplotlib" title="Matplotlib" />
-  <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" height="45" width="45" alt="Microsoft Excel" title="Excel" />
-  <img src="https://img.icons8.com/color/96/power-bi.png" height="45" width="45" alt="Power BI" title="Power BI" />
-</p>
-
-#### 🗄️ Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql" height="45" title="MySQL" alt="MySQL" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="45" title="PostgreSQL" alt="PostgreSQL" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="45" title="MongoDB" alt="MongoDB" />
-</p>
-
-#### 🤖 Machine Learning & AI
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow" title="Tensorflow"/>
-</p>
-
-#### ⚙️ Development & Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git" height="45" title="Git" alt="Git" />
-  <img src="https://skillicons.dev/icons?i=linux" height="45" title="Linux" alt="Linux" />
-  <img src="https://skillicons.dev/icons?i=postman" height="45" title="Postman" alt="Postman" />
-  <img src="https://skillicons.dev/icons?i=anaconda" height="45" title="Anaconda" alt="Anaconda" />
-</p>
-
-#### 🌐 Web Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html" height="45" title="HTML" alt="HTML" />
-  <img src="https://skillicons.dev/icons?i=css" height="45" title="CSS" alt="CSS" />
-  <img src="https://skillicons.dev/icons?i=js" height="45" title="JavaScript" alt="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=react" height="45" title="React" alt="React" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="45" title="Node.js" alt="Node.js" />
-  <img src="https://skillicons.dev/icons?i=express" height="45" title="Express.js" alt="Express.js" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="45" title="Tailwind CSS" alt="Tailwind CSS" />
-</p>
-
-#### 🎨 Design
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma" title="Figma" />
-</p>
----
-
-### 📊 GitHub Stats
-
-<!-- <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=om-ghate&show_icons=true&theme=default&hide_border=true&count_private=true" alt="Om's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=om-ghate&layout=compact&hide_border=true&theme=default" alt="Top languages" />
-</p> -->
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=om-ghate&hide_border=true&theme=default" alt="GitHub streak stats" />
-</p>
+- 🔭 **Working on:** End-to-end Data Analytics, Machine Learning & GenAI projects
+- 🤝 **Open to:** Collaborating on real-world data science, BI & web analytics projects
+- 💬 **Ask me about:** Python, SQL, Data Visualization, Dashboarding & the MERN stack
+- ⚡ **Fun fact:** I genuinely find well-written SQL queries strangely satisfying
+- 📫 **Reach me at:** [omghate9@gmail.com](mailto:omghate9@gmail.com)
 
 ---
 
-### 🤝 Connect with Me
+### 🚀 Featured Projects
 
-<p align="left">
-  <a href="https://github.com/om-ghate" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="github" height="32" width="32" />
-  </a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/om-ghate/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="32" width="32" />
-  </a>&nbsp;&nbsp;
-  <a href="https://leetcode.com/u/om_ghate/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode" height="32" width="32" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🎓 ED-SENSE</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/MERN%20Stack-1E3A8A?style=flat-square" />
+        <img src="https://img.shields.io/badge/Bayesian%20Knowledge%20Tracing-F59E0B?style=flat-square" />
+      </p>
+      <p>Full-stack educational assessment platform for early screening and dynamic intervention of children (ages 6–10) with insufficient number sense / dyscalculia. Features a <strong>38-level adaptive test</strong> across Addition, Subtraction &amp; Multiplication, Text-to-Speech, video hints, and automated PDF reports with Area, Bar &amp; Pie charts.</p>
+      <p align="center">
+        <a href="https://github.com/om-ghate/ED-SENSE"><strong>View Repository →</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🍽️ Food Waste Analysis</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-1E3A8A?style=flat-square&logo=python&logoColor=FBBF24" />
+        <img src="https://img.shields.io/badge/Pandas%20%7C%20Seaborn-2563EB?style=flat-square" />
+        <img src="https://img.shields.io/badge/EDA-F59E0B?style=flat-square" />
+      </p>
+      <p>A comprehensive 15-question exploratory data analysis examining global and operational food waste drivers, trends, and reduction opportunities. Includes a clean analytical Jupyter Notebook, structured documentation, and a summary presentation deck.</p>
+      <p align="center">
+        <a href="https://github.com/om-ghate/Food-Waste-Analysis"><strong>View Repository →</strong></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🛍️ Customer Behavior Analysis</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-1E3A8A?style=flat-square&logo=python&logoColor=FBBF24" />
+        <img src="https://img.shields.io/badge/Data%20Analytics-2563EB?style=flat-square" />
+        <img src="https://img.shields.io/badge/Visualization-F59E0B?style=flat-square" />
+      </p>
+      <p>Analyzes purchasing patterns, customer segmentation, and spending behavior to uncover actionable insights for retention, pricing, and targeted marketing strategies.</p>
+      <p align="center">
+        <a href="https://github.com/om-ghate/Customer-Behavior-Analysis"><strong>View Repository →</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📱 Social Media Analytics</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-1E3A8A?style=flat-square&logo=python&logoColor=FBBF24" />
+        <img src="https://img.shields.io/badge/Engagement%20Metrics-2563EB?style=flat-square" />
+        <img src="https://img.shields.io/badge/BI-F59E0B?style=flat-square" />
+      </p>
+      <p>Data-driven study of social media engagement, reach, and content performance across platforms to identify what drives audience interaction and growth.</p>
+      <p align="center">
+        <a href="https://github.com/om-ghate/Social-Media-Analytics"><strong>View Repository →</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>📌 More Data &amp; Database Projects (Click to expand)</strong></summary>
+<br />
+
+| Project | Domain | Key Tech & Highlights |
+| :--- | :--- | :--- |
+| **Hospital Database SQL Project** | Database / SQL | Solved 12 analytical healthcare queries in **MySQL** using CTEs, Window Functions, Joins & Triggers. |
+| **Global Trade Performance Dashboard** | Business Intelligence | Interactive **Microsoft Excel** dashboard combining KPIs, 7 Pivot Charts & Slicers from merged trade datasets. |
+| **Student Performance EDA** | Exploratory Analysis | **Python** notebook examining alcohol consumption & academic performance across Math & Portuguese datasets. |
+
+</details>
+
+---
+
+### 🛠️ Tech Stack & Tools
 
 <div align="center">
-  <sub>Thanks for stopping by — feel free to explore my repos or drop a message! ⭐</sub>
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://skillicons.dev/icons?i=python) ![C++](https://skillicons.dev/icons?i=cpp) ![Java](https://skillicons.dev/icons?i=java) ![JavaScript](https://skillicons.dev/icons?i=js) |
+| **Data & BI** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="Pandas"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="NumPy"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="40" alt="Matplotlib"/> <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" height="40" alt="Excel"/> <img src="https://img.icons8.com/color/96/power-bi.png" height="40" alt="Power BI"/> |
+| **Databases** | ![MySQL](https://skillicons.dev/icons?i=mysql) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MongoDB](https://skillicons.dev/icons?i=mongodb) |
+| **ML & AI** | ![TensorFlow](https://skillicons.dev/icons?i=tensorflow) |
+| **Web Dev** | ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css) ![React](https://skillicons.dev/icons?i=react) ![NodeJS](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![Tailwind](https://skillicons.dev/icons?i=tailwind) |
+| **Tools & Design** | ![Git](https://skillicons.dev/icons?i=git) ![Linux](https://skillicons.dev/icons?i=linux) ![Postman](https://skillicons.dev/icons?i=postman) ![Anaconda](https://skillicons.dev/icons?i=anaconda) ![Figma](https://skillicons.dev/icons?i=figma) |
+
 </div>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=om-ghate&hide_border=true&stroke=1E3A8A&ring=F59E0B&fire=F59E0B&currStreakLabel=1E3A8A&sideLabels=1E3A8A&dates=475569&currStreakNum=0F172A&sideNums=0F172A&background=FFFFFF" alt="GitHub Streak Stats" />
+
+<br />
+
+<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=om-ghate&bg_color=ffffff&color=1E3A8A&line=2563EB&point=F59E0B&area=true&area_color=DBEAFE&hide_border=true" alt="Om's GitHub Activity Graph" />
+
+</div>
+
+---
+
+### 🤝 Connect With Me
+
+<div align="center">
+  <a href="https://github.com/om-ghate" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-172554?style=for-the-badge&logo=github&logoColor=FBBF24" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/om-ghate/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/om_ghate/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=0F172A" alt="LeetCode" />
+  </a>
+  <a href="mailto:omghate9@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
+
+<br />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1E3A8A&height=110&section=footer&text=Thanks%20for%20visiting!%20Feel%20free%20to%20explore%20my%20repos%20%E2%AD%90&fontSize=16&fontColor=FBBF24&fontAlignY=68" alt="Footer Banner" />
