@@ -120,10 +120,6 @@ I'm a Computer Engineering graduate from **Don Bosco Institute of Technology (DB
 
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=om-ghate&hide_border=true&stroke=1E3A8A&ring=F59E0B&fire=F59E0B&currStreakLabel=1E3A8A&sideLabels=1E3A8A&dates=475569&currStreakNum=0F172A&sideNums=0F172A&background=FFFFFF" alt="GitHub Streak Stats" />
 
-<br />
-
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=om-ghate&bg_color=ffffff&color=1E3A8A&line=2563EB&point=F59E0B&area=true&area_color=DBEAFE&hide_border=true" alt="Om's GitHub Activity Graph" />
-
 </div>
 
 ---
