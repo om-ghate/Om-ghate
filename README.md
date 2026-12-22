@@ -95,19 +95,6 @@ I'm a Computer Engineering graduate from **Don Bosco Institute of Technology (DB
     </td>
   </tr>
 </table>
-
-<details>
-<summary><strong>📌 More Data &amp; Database Projects (Click to expand)</strong></summary>
-<br />
-
-| Project | Domain | Key Tech & Highlights |
-| :--- | :--- | :--- |
-| **Hospital Database SQL Project** | Database / SQL | Solved 12 analytical healthcare queries in **MySQL** using CTEs, Window Functions, Joins & Triggers. |
-| **Global Trade Performance Dashboard** | Business Intelligence | Interactive **Microsoft Excel** dashboard combining KPIs, 7 Pivot Charts & Slicers from merged trade datasets. |
-| **Student Performance EDA** | Exploratory Analysis | **Python** notebook examining alcohol consumption & academic performance across Math & Portuguese datasets. |
-
-</details>
-
 ---
 
 ### 🛠️ Tech Stack & Tools
