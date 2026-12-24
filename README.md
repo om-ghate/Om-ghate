@@ -95,7 +95,6 @@ I'm a Computer Engineering graduate from **Don Bosco Institute of Technology (DB
     </td>
   </tr>
 </table>
----
 
 ### 🛠️ Tech Stack & Tools
 
