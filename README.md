@@ -7,10 +7,7 @@
 <br />
 
 <p align="center">
-  <a href="https://github.com/om-ghate">
-    <img src="https://komarev.com/ghpvc/?username=om-ghate&label=Profile%20Views&color=1E3A8A&style=for-the-badge" alt="Profile views" />
-  </a>
-  <a href="mailto:omghate9@gmail.com">
+    <a href="mailto:omghate9@gmail.com">
     <img src="https://img.shields.io/badge/Email-omghate9@gmail.com-1E3A8A?style=for-the-badge&logo=gmail&logoColor=FBBF24" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/om-ghate/">
